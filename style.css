@@ -756,7 +756,7 @@ main { max-width: 980px; margin: 0 auto; padding: 0 16px 50px; }
   .tab-short { display: inline; }
   .q-when { font-size: 0.66rem; }
 }
-.tab-short { display: none; }
+@media (min-width: 561px) { .tab-short { display: none; } } /* 폰에서는 짧은 이름이 보여야 해요 */
 
 /* 📘 교과서 표현 카드 */
 .card.textbook .card-tag { background: linear-gradient(135deg, #2563eb, #1e40af); }
@@ -802,3 +802,4 @@ main { max-width: 980px; margin: 0 auto; padding: 0 16px 50px; }
   border-radius: 999px; padding: 3px 10px; font-weight: 800; font-size: 0.82rem;
 }
 .plan-mic .mic-feedback .heard { display: block; margin-top: 4px; font-weight: 500; }
+@media (max-width: 360px) { .tabs { padding: 10px 6px; gap: 4px; } .tab-btn { padding: 11px 2px; font-size: 0.78rem; } .tab-count { margin-left: 2px; padding: 1px 4px; } } /* 아주 좁은 폰에서 옆으로 안 넘치게 */
